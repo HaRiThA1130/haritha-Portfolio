@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Makireddygari Haritha | AI & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Makireddygari Haritha — Computer Science Graduate, AI/ML Researcher, and Full-Stack Developer." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            lavender: {
+              50: '#faf8ff',
+              100: '#f3eeff',
+              200: '#e9dfff',
+              300: '#d6c4ff',
+              400: '#b794ff',
+              500: '#9863ff',
+              600: '#7c3aed',
+              700: '#6d28d9',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background: radial-gradient(circle at 12% 10%, #f3eeff 0%, #faf8ff 38%, #f5f3ff 75%, #ede9fe 100%);
+      color: #1e1b4b;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 10px 30px -10px rgba(109, 40, 217, 0.12);
+    }
+    .glass-card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .glass-card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -12px rgba(124, 58, 237, 0.22);
+      border-color: rgba(167, 139, 250, 0.65);
+    }
+    .glow-pill {
+      box-shadow: 0 0 24px rgba(139, 92, 246, 0.25);
+    }
+    .gradient-text {
+      background: linear-gradient(135deg, #5b21b6 0%, #7c3aed 48%, #a855f7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-purple-200 selection:text-purple-900">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-purple-100/80 bg-white/70 backdrop-blur-lg">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#top" class="font-display text-lg font-extrabold tracking-tight text-indigo-950">
+        Haritha<span class="text-purple-600">.dev</span>
+      </a>
+      <nav class="hidden gap-7 text-sm font-medium text-slate-600 md:flex">
+        <a href="#about" class="transition hover:text-purple-700">About</a>
+        <a href="#skills" class="transition hover:text-purple-700">Skills</a>
+        <a href="#projects" class="transition hover:text-purple-700">Projects</a>
+        <a href="#achievements" class="transition hover:text-purple-700">Achievements</a>
+        <a href="#education" class="transition hover:text-purple-700">Education</a>
+      </nav>
+      <a href="#contact" class="rounded-full bg-purple-600 px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-purple-700">
+        Get in Touch
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden px-6 pb-20 pt-16 md:pt-24">
+    <div class="pointer-events-none absolute -top-24 left-1/2 h-96 w-96 -translate-x-1/2 rounded-full bg-purple-300/30 blur-3xl"></div>
+    <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <div class="mb-5 inline-flex items-center gap-2 rounded-full border border-purple-200 bg-white/80 px-4 py-1.5 text-xs font-semibold text-purple-700 glow-pill">
+          <span class="h-2 w-2 rounded-full bg-purple-500"></span>
+          Computer Science Graduate · AI/ML &amp; Full-Stack Developer
+        </div>
+        <h1 class="font-display text-4xl font-extrabold leading-tight tracking-tight text-indigo-950 sm:text-5xl lg:text-6xl">
+          Hi, I'm <span class="gradient-text">Makireddygari Haritha</span>
+        </h1>
+        <p id="about" class="mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          Computer Science graduate with strong knowledge of <strong>Python</strong>, <strong>SQL</strong>, <strong>SDLC</strong>, <strong>Agile methodologies</strong>, and cloud-based application development. Passionate about designing scalable software solutions, troubleshooting application issues, collaborating with cross-functional teams, and building full-stack &amp; AI-powered applications with <strong>Flask</strong>, <strong>Firebase</strong>, and <strong>Git</strong>.
+        </p>
+
+        <!-- Action & Social Links -->
+        <div class="mt-8 flex flex-wrap items-center gap-3">
+          <a href="#projects" class="rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition hover:opacity-95">
+            Explore Projects
+          </a>
+          <a href="https://github.com/HaRiThA1130" target="_blank" rel="noopener noreferrer" class="glass-card glass-card-hover inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-indigo-950">
+            <svg class="h-4 w-4 text-purple-700" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub
+          </a>
+          <a href="https://linkedin.com/in/makireddygari-haritha" target="_blank" rel="noopener noreferrer" class="glass-card glass-card-hover inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-indigo-950">
+            <svg class="h-4 w-4 text-purple-700" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Quick Copy Contact Pills -->
+        <div class="mt-6 flex flex-wrap gap-3 text-xs font-medium text-slate-600">
+          <button onclick="copyText('makireddyharithareddy@gmail.com', this)" class="inline-flex items-center gap-2 rounded-lg border border-purple-200/80 bg-white/70 px-3 py-1.5 transition hover:border-purple-400 hover:text-purple-800">
+            <span>makireddyharithareddy@gmail.com</span>
+            <span class="rounded bg-purple-100 px-1.5 py-0.5 text-[10px] font-semibold text-purple-700">Copy</span>
+          </button>
+          <button onclick="copyText('+91 9063782004', this)" class="inline-flex items-center gap-2 rounded-lg border border-purple-200/80 bg-white/70 px-3 py-1.5 transition hover:border-purple-400 hover:text-purple-800">
+            <span>+91 9063782004</span>
+            <span class="rounded bg-purple-100 px-1.5 py-0.5 text-[10px] font-semibold text-purple-700">Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Developer Highlight Snapshot Card -->
+      <div class="lg:col-span-5">
+        <div class="glass-card relative rounded-3xl p-7">
+          <div class="mb-5 flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Key Highlights</span>
+            <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-semibold text-purple-800">B.Tech CSE · 8.95 GPA</span>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="rounded-2xl bg-gradient-to-br from-purple-50 to-white p-4 border border-purple-100">
+              <p class="font-display text-2xl font-extrabold text-purple-700">99%</p>
+              <p class="mt-1 text-xs font-medium text-slate-600">Faster attendance processing (3.2s avg)</p>
+            </div>
+            <div class="rounded-2xl bg-gradient-to-br from-indigo-50 to-white p-4 border border-indigo-100">
+              <p class="font-display text-2xl font-extrabold text-indigo-700">Q2 Journal</p>
+              <p class="mt-1 text-xs font-medium text-slate-600">Published in Springer Nature Computer Science</p>
+            </div>
+            <div class="rounded-2xl bg-gradient-to-br from-fuchsia-50 to-white p-4 border border-fuchsia-100">
+              <p class="font-display text-2xl font-extrabold text-fuchsia-700">3x Podium</p>
+              <p class="mt-1 text-xs font-medium text-slate-600">National Hackathon &amp; AI Challenge winner</p>
+            </div>
+            <div class="rounded-2xl bg-gradient-to-br from-violet-50 to-white p-4 border border-violet-100">
+              <p class="font-display text-2xl font-extrabold text-violet-700">100+ Days</p>
+              <p class="mt-1 text-xs font-medium text-slate-600">DSA problem-solving streak on GeeksforGeeks</p>
+            </div>
+          </div>
+          <p class="mt-5 text-center text-xs italic text-purple-700/80">"Small steps, every day."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills" class="px-6 py-16">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Technical Stack</span>
+        <h2 class="font-display mt-1 text-3xl font-extrabold text-indigo-950">Skills &amp; Technologies</h2>
+      </div>
+
+      <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">Programming</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-purple-100/80 px-3 py-1 text-xs font-semibold text-purple-900">Python</span>
+            <span class="rounded-lg bg-purple-100/80 px-3 py-1 text-xs font-semibold text-purple-900">Java</span>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">Core CS</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Data Structures &amp; Algorithms</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">OOP</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">DBMS</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Operating Systems</span>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">Web &amp; APIs</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-violet-100/80 px-3 py-1 text-xs font-semibold text-violet-900">HTML</span>
+            <span class="rounded-lg bg-violet-100/80 px-3 py-1 text-xs font-semibold text-violet-900">CSS</span>
+            <span class="rounded-lg bg-violet-100/80 px-3 py-1 text-xs font-semibold text-violet-900">JavaScript</span>
+            <span class="rounded-lg bg-violet-100/80 px-3 py-1 text-xs font-semibold text-violet-900">Flask</span>
+            <span class="rounded-lg bg-violet-100/80 px-3 py-1 text-xs font-semibold text-violet-900">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">Databases</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-purple-100/80 px-3 py-1 text-xs font-semibold text-purple-900">MySQL</span>
+            <span class="rounded-lg bg-purple-100/80 px-3 py-1 text-xs font-semibold text-purple-900">MongoDB</span>
+            <span class="rounded-lg bg-purple-100/80 px-3 py-1 text-xs font-semibold text-purple-900">Firebase</span>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">AI / ML</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-fuchsia-100/80 px-3 py-1 text-xs font-semibold text-fuchsia-900">Machine Learning</span>
+            <span class="rounded-lg bg-fuchsia-100/80 px-3 py-1 text-xs font-semibold text-fuchsia-900">Computer Vision</span>
+            <span class="rounded-lg bg-fuchsia-100/80 px-3 py-1 text-xs font-semibold text-fuchsia-900">Natural Language Processing</span>
+            <span class="rounded-lg bg-fuchsia-100/80 px-3 py-1 text-xs font-semibold text-fuchsia-900">Deep Learning</span>
+          </div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <h3 class="font-display text-base font-bold text-indigo-950">Tools &amp; Technologies</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Git</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">GitHub</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Kaggle</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Roboflow</span>
+            <span class="rounded-lg bg-indigo-100/80 px-3 py-1 text-xs font-semibold text-indigo-900">Postman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="px-6 py-16">
+    <div class="mx-auto max-w-6xl">
+      <div class="mb-10 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Research &amp; Engineering</span>
+          <h2 class="font-display mt-1 text-3xl font-extrabold text-indigo-950">Featured Projects</h2>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="filterProjects('all')" class="filter-btn active rounded-full bg-purple-600 px-4 py-1.5 text-xs font-semibold text-white transition" data-filter="all">All</button>
+          <button onclick="filterProjects('cv')" class="filter-btn rounded-full bg-white/80 px-4 py-1.5 text-xs font-semibold text-slate-700 border border-purple-200 transition hover:border-purple-400" data-filter="cv">Computer Vision</button>
+          <button onclick="filterProjects('nlp')" class="filter-btn rounded-full bg-white/80 px-4 py-1.5 text-xs font-semibold text-slate-700 border border-purple-200 transition hover:border-purple-400" data-filter="nlp">NLP &amp; Web</button>
+        </div>
+      </div>
+
+      <div class="grid gap-8 lg:grid-cols-2">
+        <!-- Project 1: NetMark -->
+        <article class="project-card glass-card glass-card-hover flex flex-col justify-between rounded-3xl p-8" data-category="cv">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-bold text-purple-800">2025 · Published Research</span>
+              <a href="https://github.com/HaRiThA1130" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-purple-700 hover:underline">GitHub Project ↗</a>
+            </div>
+            <h3 class="font-display mt-4 text-2xl font-extrabold text-indigo-950">NetMark — Instant Network Attendance App</h3>
+            <ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-600">
+              <li>• Designed and developed an Android-based Instant Network Attendance System reducing attendance processing time by <strong>99% (3.2s avg)</strong>, outperforming over 90% of existing systems.</li>
+              <li>• Implemented multi-layer authentication combining subnet validation and face verification using <strong>MediaPipe</strong> and the <strong>MobileFaceNet</strong> model with Cosine Similarity.</li>
+              <li>• Published research in <strong>Springer Nature Computer Science</strong> (Q2 international journal): <em>Netmark: Automated Instant Network Attendance</em>.</li>
+            </ul>
+          </div>
+          <div class="mt-6">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Flutter</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Python</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Flask</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Firebase (GCP)</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">MediaPipe</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">MobileFaceNet</span>
+            </div>
+            <button onclick="openModal('netmark')" class="mt-5 w-full rounded-xl border border-purple-200 bg-purple-50/70 py-2.5 text-xs font-bold text-purple-800 transition hover:bg-purple-100">
+              View Architecture &amp; Impact
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2: Text Summarization -->
+        <article class="project-card glass-card glass-card-hover flex flex-col justify-between rounded-3xl p-8" data-category="nlp">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800">2026 · NLP Web Application</span>
+              <a href="https://github.com/HaRiThA1130" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-purple-700 hover:underline">GitHub Project ↗</a>
+            </div>
+            <h3 class="font-display mt-4 text-2xl font-extrabold text-indigo-950">Discourse-Aware Automatic Text Summarization</h3>
+            <ul class="mt-4 space-y-2.5 text-sm leading-relaxed text-slate-600">
+              <li>• Developed a Python <strong>Flask</strong>-based web application for abstractive text summarization powered by the <strong>BART</strong> transformer model.</li>
+              <li>• Designed a responsive user interface using <strong>HTML, CSS, and JavaScript</strong> for seamless text input and real-time summary generation.</li>
+              <li>• Improved summary coherence and quality by applying tokenization, <strong>beam search</strong>, and length-penalty optimization techniques.</li>
+            </ul>
+          </div>
+          <div class="mt-6">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">BART Transformer</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Hugging Face</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">Flask</span>
+              <span class="rounded-md bg-white/90 border border-purple-100 px-2.5 py-1 text-[11px] font-semibold text-indigo-900">HTML/CSS/JS</span>
+            </div>
+            <button onclick="openModal('summarizer')" class="mt-5 w-full rounded-xl border border-purple-200 bg-purple-50/70 py-2.5 text-xs font-bold text-purple-800 transition hover:bg-purple-100">
+              View Pipeline &amp; Optimization Details
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements & Certifications -->
+  <section id="achievements" class="px-6 py-16">
+    <div class="mx-auto grid max-w-6xl gap-8 lg:grid-cols-12">
+      <!-- Achievements -->
+      <div class="lg:col-span-7">
+        <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Recognition</span>
+        <h2 class="font-display mt-1 mb-6 text-3xl font-extrabold text-indigo-950">Achievements</h2>
+        <div class="space-y-4">
+          <div class="glass-card glass-card-hover rounded-2xl p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-700">2nd Place · National Hackathon</span>
+              <span class="text-xs font-medium text-slate-500">January 2026</span>
+            </div>
+            <p class="mt-1 font-semibold text-indigo-950">Secured 2nd place at HACKEFX 2.0 Automotive National Hackathon</p>
+          </div>
+
+          <div class="glass-card glass-card-hover rounded-2xl p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-700">3rd Prize · Pitch &amp; Product</span>
+              <span class="text-xs font-medium text-slate-500">October 2025</span>
+            </div>
+            <p class="mt-1 font-semibold text-indigo-950">Won 3rd Prize in ACM Launch Pad Competition</p>
+          </div>
+
+          <div class="glass-card glass-card-hover rounded-2xl p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-700">3rd Place · AI Challenge</span>
+              <span class="text-xs font-medium text-slate-500">October 2024</span>
+            </div>
+            <p class="mt-1 font-semibold text-indigo-950">INVENTIA AI Mini Google Solution Challenge — Secured 3rd Place</p>
+          </div>
+
+          <div class="glass-card glass-card-hover rounded-2xl p-5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-purple-700">Consistent Problem Solving</span>
+              <span class="text-xs font-medium text-slate-500">GeeksforGeeks</span>
+            </div>
+            <p class="mt-1 font-semibold text-indigo-950">Achieved a 100+ day Data Structures problem-solving streak on GeeksforGeeks</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="lg:col-span-5">
+        <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Credentials</span>
+        <h2 class="font-display mt-1 mb-6 text-3xl font-extrabold text-indigo-950">Certifications</h2>
+        <div class="space-y-4">
+          <div class="glass-card glass-card-hover rounded-2xl p-6">
+            <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-bold text-purple-800">October 2025</span>
+            <h3 class="font-display mt-3 text-lg font-bold text-indigo-950">Java Full Stack</h3>
+            <p class="mt-1 text-sm font-medium text-slate-600">Issued by <strong>Wipro</strong></p>
+          </div>
+
+          <div class="glass-card glass-card-hover rounded-2xl p-6">
+            <span class="rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800">January 2024</span>
+            <h3 class="font-display mt-3 text-lg font-bold text-indigo-950">Natural Language Processing in Microsoft Azure</h3>
+            <p class="mt-1 text-sm font-medium text-slate-600">Issued by <strong>Microsoft</strong></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="px-6 py-16">
+    <div class="mx-auto max-w-6xl">
+      <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Academic Background</span>
+      <h2 class="font-display mt-1 mb-8 text-3xl font-extrabold text-indigo-950">Education</h2>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-bold text-purple-800">2022 – 2026</span>
+          <h3 class="font-display mt-4 text-lg font-bold text-indigo-950">Kalasalingam Academy of Research and Education (KARE)</h3>
+          <p class="mt-2 text-sm font-medium text-slate-700">Bachelor of Technology in Computer Science and Engineering</p>
+          <p class="mt-1 text-xs text-slate-500">Virudhunagar, Tamil Nadu, India</p>
+          <div class="mt-4 inline-block rounded-lg bg-purple-600 px-3 py-1 text-xs font-bold text-white">GPA: 8.95</div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <span class="rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800">2020 – 2022</span>
+          <h3 class="font-display mt-4 text-lg font-bold text-indigo-950">Narayana Junior College</h3>
+          <p class="mt-2 text-sm font-medium text-slate-700">Intermediate (Class XII)</p>
+          <p class="mt-1 text-xs text-slate-500">Anantapur, Andhra Pradesh, India</p>
+          <div class="mt-4 inline-block rounded-lg bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-900">Percentage: 82.8%</div>
+        </div>
+
+        <div class="glass-card glass-card-hover rounded-2xl p-6">
+          <span class="rounded-full bg-violet-100 px-3 py-1 text-xs font-bold text-violet-800">2019 – 2020</span>
+          <h3 class="font-display mt-4 text-lg font-bold text-indigo-950">Radha School Of Learning</h3>
+          <p class="mt-2 text-sm font-medium text-slate-700">Matriculation / SSC (Class X)</p>
+          <p class="mt-1 text-xs text-slate-500">Anantapur, Andhra Pradesh, India</p>
+          <div class="mt-4 inline-block rounded-lg bg-violet-100 px-3 py-1 text-xs font-bold text-violet-900">Percentage: 83.83%</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="px-6 pb-16 pt-10">
+    <div class="mx-auto max-w-6xl">
+      <div class="glass-card rounded-3xl p-8 text-center md:p-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-purple-600">Let's Connect</span>
+        <h2 class="font-display mt-2 text-3xl font-extrabold text-indigo-950">Open to Software &amp; AI Engineering Opportunities</h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-slate-600">
+          Feel free to reach out for software development roles, AI/ML collaborations, or project discussions.
+        </p>
+        <div class="mt-6 flex flex-wrap justify-center gap-4 text-sm font-semibold">
+          <a href="mailto:makireddyharithareddy@gmail.com" class="rounded-xl bg-purple-600 px-6 py-3 text-white shadow transition hover:bg-purple-700">
+            Email Me
+          </a>
+          <a href="https://linkedin.com/in/makireddygari-haritha" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-purple-200 bg-white px-6 py-3 text-indigo-950 transition hover:border-purple-400">
+            LinkedIn
+          </a>
+          <a href="https://github.com/HaRiThA1130" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-purple-200 bg-white px-6 py-3 text-indigo-950 transition hover:border-purple-400">
+            GitHub
+          </a>
+        </div>
+        <p class="mt-8 text-xs text-slate-400">© 2026 Makireddygari Haritha. Built with HTML, Tailwind CSS &amp; JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-indigo-950/40 p-4 backdrop-blur-sm" onclick="closeModalOnBackdrop(event)">
+    <div class="glass-card relative max-w-lg w-full rounded-3xl bg-white/95 p-7 shadow-2xl">
+      <button onclick="closeModal()" class="absolute right-5 top-5 rounded-full bg-purple-100 p-2 text-purple-800 hover:bg-purple-200" aria-label="Close modal">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script>
+    function copyText(text, btn) {
+      navigator.clipboard.writeText(text);
+      const badge = btn.querySelector('span:last-child');
+      const original = badge.textContent;
+      badge.textContent = 'Copied!';
+      setTimeout(() => { badge.textContent = original; }, 1600);
+    }
+
+    function filterProjects(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.classList.add('bg-purple-600', 'text-white');
+          btn.classList.remove('bg-white/80', 'text-slate-700');
+        } else {
+          btn.classList.remove('bg-purple-600', 'text-white');
+          btn.classList.add('bg-white/80', 'text-slate-700');
+        }
+      });
+      document.querySelectorAll('.project-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    const modalData = {
+      netmark: {
+        badge: '2025 · Springer Nature Q2 Publication',
+        title: 'NetMark — Instant Network Attendance System',
+        body: `
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            NetMark eliminates proxy attendance and slow manual roll calls by pairing local subnet verification with real-time on-device/server biometric face matching.
+          </p>
+          <div class="mt-4 rounded-2xl bg-purple-50 p-4 text-xs text-indigo-950 space-y-2">
+            <p><strong>1. Network Layer:</strong> Validates active device presence on the authorized local subnet.</p>
+            <p><strong>2. Biometric Layer:</strong> Detects facial landmarks via MediaPipe and computes embedding similarity using MobileFaceNet + Cosine Similarity.</p>
+            <p><strong>3. Performance:</strong> Achieves an average verification turnaround of 3.2 seconds (99% faster than traditional attendance workflows).</p>
+          </div>
+        `
+      },
+      summarizer: {
+        badge: '2026 · NLP & Abstractive Summarization',
+        title: 'Discourse-Aware Automatic Text Summarization',
+        body: `
+          <p class="mt-3 text-sm leading-relaxed text-slate-600">
+            Built to condense long-form articles and multi-paragraph documents into coherent abstractive summaries while preserving discourse structure.
+          </p>
+          <div class="mt-4 rounded-2xl bg-indigo-50 p-4 text-xs text-indigo-950 space-y-2">
+            <p><strong>1. Model Backbone:</strong> Hugging Face BART sequence-to-sequence transformer served via Python Flask REST endpoints.</p>
+            <p><strong>2. Decoding Tuning:</strong> Tuned subword tokenization, beam search width, and length-penalty hyperparameters to reduce repetition and preserve key facts.</p>
+            <p><strong>3. Frontend:</strong> Clean HTML/CSS/JavaScript web interface for instant summary generation.</p>
+          </div>
+        `
+      }
+    };
+
+    function openModal(key) {
+      const data = modalData[key];
+      document.getElementById('modalContent').innerHTML = `
+        <span class="rounded-full bg-purple-100 px-3 py-1 text-xs font-bold text-purple-800">${data.badge}</span>
+        <h3 class="font-display mt-3 text-xl font-extrabold text-indigo-950">${data.title}</h3>
+        ${data.body}
+      `;
+      const modal = document.getElementById('projectModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('projectModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'projectModal') closeModal();
+    }
+  </script>
+</body>
+</html>
